@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #2b1055, #7597de);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.container {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  width: 300px;
+}
+
+.buttons button {
+  padding: 12px 25px;
+  margin: 10px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.tai {
+  background: orange;
+  color: black;
+}
+
+.xiu {
+  background: deepskyblue;
+  color: black;
+}
+
+.dice {
+  font-size: 40px;
+  margin: 20px 0;
+}
+
+#result {
+  margin-top: 15px;
+}
